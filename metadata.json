@@ -1,0 +1,6 @@
+{
+  "name": "OfficeIndex — Free & Open-Source Office Suites on GitHub",
+  "description": "A searchable, comparable index of free and open-source Microsoft Office alternatives hosted on GitHub, including LibreOffice, ONLYOFFICE, ApexDesk, ElyOffice, GenOffice, Collabora Online, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
