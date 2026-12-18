@@ -434,6 +434,7 @@ export const AddSiteModal: React.FC<AddSiteModalProps> = ({
                 <option value="OSI Open Source">OSI Open Source</option>
                 <option value="Free Online Service">Free Online Service</option>
                 <option value="Source-Available">Source-Available / Other</option>
+                <option value="Freeware / Freemium">Freeware / Freemium</option>
               </select>
             </div>
 

@@ -176,6 +176,83 @@ const SIMPLE_COPY_BY_ID: Record<string, SimpleSuiteCopy> = {
     shortType: 'Writing Only',
     beginnerFriendly: false,
   },
+  wordcraft: {
+    description:
+      'New free Word-style writing app from the ArtCraft team. Promising, but still alpha — keep backups.',
+    shortType: 'New Word Alternative',
+    beginnerFriendly: false,
+  },
+  gridcraft: {
+    description:
+      'New free Excel-style spreadsheet app from the ArtCraft team. Still alpha — check saved files elsewhere.',
+    shortType: 'New Excel Alternative',
+    beginnerFriendly: false,
+  },
+  deckcraft: {
+    description:
+      'New free PowerPoint-style slides app from the ArtCraft team. Still alpha — test decks before presenting.',
+    shortType: 'New Slides Alternative',
+    beginnerFriendly: false,
+  },
+  pdfcraft: {
+    description:
+      'New free PDF reader and editor from the ArtCraft team that works offline with no account.',
+    shortType: 'New PDF App',
+    beginnerFriendly: false,
+  },
+  bento: {
+    description:
+      'Make slides in your browser and send one single file that contains the deck and the editor.',
+    shortType: 'Slides in One File',
+    beginnerFriendly: true,
+  },
+  tinylittleoffice: {
+    description:
+      'Write a letter, sheet or deck online and share it as one link — no account, nothing saved on a server.',
+    shortType: 'Document in a Link',
+    beginnerFriendly: true,
+  },
+  vibeoffice: {
+    description:
+      'Classic Office-style documents, spreadsheets and slides right in your browser, with files staying on your computer.',
+    shortType: 'Retro Browser Office',
+    beginnerFriendly: true,
+  },
+  pptist: {
+    description: 'Make and present PowerPoint-style slides online in your browser.',
+    shortType: 'Online Slides',
+    beginnerFriendly: true,
+  },
+  'wps-office': {
+    description:
+      'Free suite that looks much like Microsoft Word, Excel and PowerPoint, on computer and phone. Has ads and paid extras.',
+    shortType: 'Most Like MS Office',
+    beginnerFriendly: true,
+  },
+  freeoffice: {
+    description:
+      'Free, lightweight Word, Excel and PowerPoint-style apps for your computer from SoftMaker.',
+    shortType: 'Lightweight Computer App',
+    beginnerFriendly: true,
+  },
+  'polaris-office': {
+    description:
+      'Edit documents, spreadsheets, slides and PDFs in your browser or phone app; free tier is limited.',
+    shortType: 'Online & Phone Office',
+    beginnerFriendly: true,
+  },
+  notion: {
+    description:
+      'Notes, documents, wikis and simple databases in one online workspace, free for individuals.',
+    shortType: 'Notes & Docs Workspace',
+    beginnerFriendly: true,
+  },
+  framacalc: {
+    description:
+      'Start a shared spreadsheet online in one click — no account or sign-up required.',
+    shortType: 'Instant No-Login Sheet',
+    beginnerFriendly: true,
+  },
 };
 
 const SIMPLE_MODULE_NAMES: Record<AppModule, string> = {
@@ -253,6 +330,8 @@ export function formatSimpleLicense(licenseClass: LicenseClass): string {
       return 'Free for Personal Use';
     case 'Free Online Service':
       return 'Free Online';
+    case 'Freeware / Freemium':
+      return 'Free (Paid Extras)';
   }
 }
 

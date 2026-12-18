@@ -541,6 +541,10 @@ export default function App() {
                     <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
                       Free Online Service
                     </div>
+                  ) : suite.licenseClass === 'Freeware / Freemium' ? (
+                    <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                      Freeware / Freemium (not open source)
+                    </div>
                   ) : (
                     <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
                       OSI Open Source

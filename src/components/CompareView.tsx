@@ -186,6 +186,10 @@ export const CompareView: React.FC<CompareViewProps> = ({
                       <div className="mt-1 text-xs text-slate-500 dark:text-slate-400">
                         Free Online Service
                       </div>
+                    ) : s.licenseClass === 'Freeware / Freemium' ? (
+                      <div className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+                        Freeware / Freemium (not open source)
+                      </div>
                     ) : (
                       <div className="mt-1 text-xs text-emerald-700 dark:text-emerald-400">
                         OSI Open Source
